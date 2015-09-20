@@ -9,3 +9,6 @@ Implementation is done in JAVA using JMonkeyEngine (http://jmonkeyengine.org/). 
 My YouTube channel where I sometimes publish videos of the progress:
 
 https://www.youtube.com/user/Kaljis83/videos
+
+## Contact
+We have a super secret lair at IRC channel #OpenKeeper on Freenode. Feel free to idle there.
