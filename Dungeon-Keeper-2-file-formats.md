@@ -5,7 +5,7 @@ We are not documenting the formats, no, it is not our goal. And there are other 
 * WAD archives, **100%** (we can extract and support decompression)
 * HiScores.dat, **100%** :)
 * KCS camera sweep data, **95%** (FOV & Near are a bit iffy)
-* BF4 font files, **75%** (currently stuck at RLE decoding, but we have specs)
+* BF4 font files, **95%** (there might be unknown compression used on some language version)
 * KMF models & animations, **95%** (some parameters are not understood)
 * KWD & KLD map/data files, **90%** (these are huge, some unknown attributes & usage etc.)
 * STD sound archives, **95%** (probably just archives)
