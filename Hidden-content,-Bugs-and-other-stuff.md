@@ -1,4 +1,4 @@
-# Hidden content, Bugs and other stuff
+# Trivia
 
 This section is more like a list of things we found so far hidden in the game.
 
