@@ -18,32 +18,3 @@ This section is more like a list of things we found so far hidden in the game.
   * A huge amount of Dungeon Keeper I sprites (238 to be exact) with some weird placeholder icons (like hand drawn numbers) are still there
   * A *.psd (Adobe Photoshop) file for the title screen (although it seems it was just for adding the mature logo)
   * Placeholder graphics for the main menu controls (slider, button, etc.)
-  * Several spell icons (called c-spells) of not implemented (or at least not usable) spells:
-    * spit
-    * Sureshot
-    * Teleport
-    * touch of death
-    * wind
-    * Armour
-    * arrow
-    * dark arrow
-    * Disruption
-    * drain
-    * fireball
-    * firebomb
-    * Firebomb-2
-    * freeze
-    * gas cloud
-    * gas missile
-    * grenade
-    * guided bolt
-    * hailstorm
-    * haste
-    * Haste Self
-    * invisible
-    * invulnerable
-    * knives
-    * lightning
-    * raise dead
-    * skeleton army
-    * slow
