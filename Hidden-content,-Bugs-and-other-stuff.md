@@ -7,3 +7,14 @@ This section is more like a list of things we found so far hidden in the game.
 2. Due to a bug in the main game, the hero stone bridge was built the same way like the wooden bridge (which led to a wrong arrangement of the arches) [More Info & Screenshot](https://github.com/tonihele/OpenKeeper/pull/75#issuecomment-127011260)
 
 3. An experimental bumpmapping option was implemented. The water looks butt-ugly. [More Info](https://github.com/tonihele/OpenKeeper/issues/60)
+
+4. There are several unused textures, models and screenshots (propably taken in mid-development).
+  * Several template textures for the campaign level selection
+  * Developer Screenshots:
+    * A screenshot of the level selection in development (textures not final, no secret levels)
+    * A screenshot of the main menu without text
+    * Several screenshots of the models used for the mpd progress 
+  * The mpd level selection should have been the same way as the campaign (a table with models to click). The models are still there, but unfinished.
+  * A huge amount of Dungeon Keeper I sprites (238 to be exact) with some weird placeholder icons (like hand drawn numbers) are still there
+  * A *.psd (Adobe Photoshop) file for the title screen (although it seems it was just for adding the mature logo)
+  * Placeholder graphics for the main menu controls (slider, button, etc.)
