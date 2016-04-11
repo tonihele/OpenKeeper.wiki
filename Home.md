@@ -11,4 +11,4 @@ My YouTube channel where I sometimes publish videos of the progress:
 https://www.youtube.com/user/Kaljis83/videos
 
 ## Contact
-We have a super secret lair at IRC channel #OpenKeeper on Freenode. Feel free to idle there. For more persistent discussion and/or feedback, try [this forum at keeperklan.com](https://keeperklan.com/forums/101-OpenKeeper).
+We have a super secret lair at [IRC channel #OpenKeeper on Freenode](https://webchat.freenode.net/?channels=OpenKeeper). Feel free to idle there. For more persistent discussion and/or feedback, try [this forum at keeperklan.com](https://keeperklan.com/forums/101-OpenKeeper).
