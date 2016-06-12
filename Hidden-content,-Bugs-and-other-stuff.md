@@ -6,7 +6,7 @@ This section is more like a list of things we found so far hidden in the game.
 
 2. Due to a bug in the main game, the hero stone bridge was built the same way like the wooden bridge (which led to a wrong arrangement of the arches) [More Info & Screenshot](https://github.com/tonihele/OpenKeeper/pull/75#issuecomment-127011260)
 
-3. An experimental bumpmapping option was implemented. The water looks butt-ugly. [More Info](https://github.com/tonihele/OpenKeeper/issues/60)
+3. An experimental bumpmapping option was implemented. The water looks butt-ugly. [More Info & Screenshots](https://github.com/tonihele/OpenKeeper/issues/60)
 
 4. There are several unused textures, models and screenshots (propably taken in mid-development).
   * Several template textures for the campaign level selection
