@@ -8,7 +8,10 @@ We plan to support the Dungeon Keeper II original command line parameters. The o
 
 ## Using them with gradle _(for developers only)_
 Since there is no default option for arguments in gradle, but we implemented something similar which should make it fairly easy to run OpenKeeper (or the executable classes) with parameters.
-Each parameter value is getting separated by comma as a value of -Pargs. _Please note that you have to add the minus in front of the parameter key!_
+
+Each parameter value is getting separated by comma as a value of `-Pargs`.
+
+_Please note that you have to add the minus in front of the parameter key!_
 
 **Example:**
 
