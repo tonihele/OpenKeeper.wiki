@@ -15,7 +15,7 @@ _Please note that you have to add the minus in front of the parameter key!_
 
 **Example:**
 
-`-Pargs=-level,level1,-debug`
+`-Pargs=-level,level1,-debug` is equivalent to the application parameters `-level level1 -debug`
 
 This loads _level 1_ in _debug mode_
 
