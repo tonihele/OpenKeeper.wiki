@@ -22,3 +22,5 @@ This section is more like a list of things we found so far hidden in the game.
   * A Torture chamber model called "torture_pendulum" [Screenshot](https://raw.githubusercontent.com/ufdada/dk2-tools/421dc4dd8408c167c1781fb92c09811d3a7da419/Screens/torture_pendulum.png). Since there a sound files containing FE in its name (for FrontEnd) it could even mean that this was a model for the main menu.
 
 1. The multiplayer was going to have clan support and matchmaking. Both were scrapped but the translation can still be found in the text files.
+
+1. The gui should have had an expert mode, which probably unveils things like the number of creatures for every task (training, torture and so on..)
