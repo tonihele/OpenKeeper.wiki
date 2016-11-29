@@ -2,7 +2,7 @@
 
 1. Due to a bug in the main game, the hero stone bridge was built the same way like the wooden bridge (which led to a wrong arrangement of the arches) [More Info & Screenshot](https://github.com/tonihele/OpenKeeper/pull/75#issuecomment-127011260)
 
-1. If digging a tile is canceled while the imps are digging at it, they bug out while trying to reclaim it. They rotate 90 degrees, which looks like a dance. Reclaiming takes way longer but also brings more experience points (good if you want to level up the imps)
+1. If digging a tile is canceled in the moment imps try to dig it, the imps bug out while trying to reclaim it. They rotate 90 degrees back and forth, which looks like a dance. Reclaiming takes way longer but also brings more experience points (good if you want to level up the imps)
 
 # Trivia
 
