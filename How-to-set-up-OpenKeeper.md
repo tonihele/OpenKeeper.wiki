@@ -24,11 +24,11 @@ Then,
 Alright, we got you covered. It is either we haven't done any releases yet, or you think our release cycle sucks. You don't need to understand anything about Java, coding or IDEs. Just a bit about executing stuff on the command line. That is the scariest part. But if you manage that. You can just lube up you mouse fingers and start the game.
 
 Here is what you need:
-* Java JRE or JDK 8 or newer (though personally I haven't tested 9 or newer)
+* Java JDK 8 or newer (though personally I haven't tested 9 or newer)
 * Internet connection
 
 Here is what you do:
-1. Install Java JRE/JDK
+1. Install Java JDK
 2. Get our code from the branch you want (master is the default and the most stable), just see our GitHub main page and click Clone or download. Download the ZIP and extract it
 3. Open command line (CMD) and browse to the directory you just extracted the code
 4. Type "gradlew distzip" (or "./gradew distzip" in Linux or similar)
