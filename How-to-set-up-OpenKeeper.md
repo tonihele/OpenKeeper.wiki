@@ -31,6 +31,6 @@ Here is what you do:
 1. Install Java JDK
 2. Get our code from the branch you want (master is the default and the most stable), just see our GitHub main page and click Clone or download. Download the ZIP and extract it
 3. Open command line (CMD) and browse to the directory you just extracted the code
-4. Type "gradlew distzip" (or "./gradew distzip" in Linux or similar)
+4. Type `gradlew distzip` (or `./gradew distzip` in Linux or similar)
 5. Wait until the process completes and you should find a ZIP file under "/build/distributions/"
 6. Extract the ZIP where you want and find "bin" directory. There should be the executables, for both Windows and Linux/Mac. OpenKeeper.bat is for Windows, just launch it and play.
