@@ -24,7 +24,7 @@ Then,
 Alright, we got you covered. It is either we haven't done any releases yet, or you think our release cycle sucks. You don't need to understand anything about Java, coding or IDEs. Just a bit about executing stuff on the command line. That is the scariest part. But if you manage that. You can just lube up you mouse fingers and start the game.
 
 Here is what you need:
-* Java JDK 8 or newer (though personally I haven't tested 9 or newer)
+* Java JDK 8
 * Internet connection
 
 Here is what you do:
