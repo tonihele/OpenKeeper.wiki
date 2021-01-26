@@ -1,4 +1,4 @@
-![OpenKeeper](https://github.com/tonihele/OpenKeeper/blob/master/src/toniarts/openkeeper/gui/icons/openkeeper128.png)
+![OpenKeeper](https://raw.githubusercontent.com/tonihele/OpenKeeper/master/assets/Icons/openkeeper128.png)
 # What is OpenKeeper?
 Dungeon Keeper II remake.
 
