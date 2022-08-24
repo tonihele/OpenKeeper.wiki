@@ -1,9 +1,9 @@
 OpenKeeper uses Gradle to be IDE independent. You can run, commit and update the project from any Java IDE supporting Gradle, or even no IDE at all, since Gradle can build the code on it's own.
 
-# jMonkey SDK (based on Netbeans)
-While you don't really need to use the JME SDK, I personally use it, JME 3.3 SDK version (Netbeans 12). It comes with material editors and whatnot you can possibly use.
+# jMonkeyEngine SDK (based on Netbeans)
+While you don't really need to use the JME SDK, I personally use it, JME 3.4 SDK version (Netbeans 14). It comes with material editors and whatnot you can possibly use.
 
-First, install gradle plugin (should be pre-installed):
+First, install Gradle plugin (should be pre-installed):
 
 Tools / Plugins / Available plugins / search "gradle"
 
@@ -24,11 +24,11 @@ Then,
 Alright, we got you covered. It is either we haven't done any releases yet, or you think our release cycle sucks. You don't need to understand anything about Java, coding or IDEs. Just a bit about executing stuff on the command line. That is the scariest part. But if you manage that. You can just lube up you mouse fingers and start the game.
 
 Here is what you need:
-* Java JDK 11
+* Java JDK 17
 * Internet connection
 
 Here is what you do:
-1. Install Java JDK (https://adoptopenjdk.net/)
+1. Install Java JDK ([https://adoptium.net/](https://adoptium.net/))
 2. Get our code from the branch you want (master is the default and the most stable), just see our GitHub main page and click Clone or download. Download the ZIP and extract it
 3. Open command line (CMD) and browse to the directory you just extracted the code
 4. Type `gradlew distzip` (or `./gradlew distzip` in Linux or similar)
