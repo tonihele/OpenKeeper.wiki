@@ -1,7 +1,7 @@
 OpenKeeper uses Gradle to be IDE independent. You can run, commit and update the project from any Java IDE supporting Gradle, or even no IDE at all, since Gradle can build the code on it's own.
 
 # jMonkeyEngine SDK (based on Netbeans)
-While you don't really need to use the JME SDK (Netbeans based), I personally use it. It comes with material editors and whatnot you can possibly use.
+While you don't really need to use the JME SDK, I personally use it. It comes with material editors and whatnot you can possibly use.
 
 First, install Gradle plugin (should be pre-installed):
 
