@@ -22,12 +22,12 @@ This starts JFR after 20 seconds and writes a `recording.jfr` file on exit.
 ```sh
 jfrconv --threads --dot -X ".+glfwSwapBuffers|.+emitEvent" --total --simple --highlight "State[.$]|Control|System" --title 'Time spent' recording.jfr
 ```
-The generated html flamegraphs can be shared e.g. via Gist and https://gistpreview.github.io/.
+The generated html flamegraphs can be shared e.g. via [Gist](https://gist.github.com/) and https://gistpreview.github.io/.
 
 ## VisualVM
 
 [VisualVM](https://visualvm.github.io/) is a free Java profiler.  
-There is a [VSCode extension](https://marketplace.visualstudio.com/items?itemName=oracle-labs-graalvm.visualvm-vscode) which takes care of setting correct source roots and makes launching VisualVM straightforward.
+There is a [VSCode extension](https://marketplace.visualstudio.com/items?itemName=oracle-labs-graalvm.visualvm-vscode) which takes care of setting correct source roots and makes launching it straightforward.
 
 ### CPU Profiling
 
@@ -43,3 +43,4 @@ There is a [VSCode extension](https://marketplace.visualstudio.com/items?itemNam
 ## async-profiler
 
 [async-profiler](https://github.com/async-profiler/async-profiler) offers accurate low-overhead profiling, but only on Linux or WSL2.
+A Windows version + IDE integration is available only in IntelliJ Ultimate.
