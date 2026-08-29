@@ -32,3 +32,9 @@ Here is what you do:
 2. Get our code from the branch you want (master is the default and the most stable), just see our GitHub main page and click Clone or download. Download the ZIP and extract it
 3. Open command line (CMD) and browse to the directory you just extracted the code
 4. Type `gradlew run` (or `./gradlew run` in Linux or similar)
+
+# Arch Linux
+
+There is an AUR Package available for Arch, that lets you build, install, and run OpenKeeper easily.
+
+[openkeeper-git](https://aur.archlinux.org/packages/openkeeper-git)
