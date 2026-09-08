@@ -18,7 +18,7 @@ This section is more like a list of things we found so far hidden in the game.
     * A screenshot of the level selection in development (textures not final, no secret levels)
     * A screenshot of the main menu without text
     * Several screenshots of the models used for the mpd progress 
-  * The mpd level selection should have been the same way as the campaign (a table with models to click). The models are still there, but unfinished.[Screenshot of all parts put together](https://raw.githubusercontent.com/ufdada/dk2-tools/421dc4dd8408c167c1781fb92c09811d3a7da419/Screens/mpd_maps.png)
+  * The mpd level selection should have been the same way as the campaign (a table with models to click). The models are still there, but unfinished.[Screenshot of all parts put together](https://raw.githubusercontent.com/ufdada/dk2-tools/421dc4dd8408c167c1781fb92c09811d3a7da419/Screens/mpd_maps.png). The MPD Table would've been placed behind the Jail (there is a Camera Transition going there). Also with camera paths to Main menu, Multiplayer and Options.
   * A huge amount of Dungeon Keeper I sprites (238 to be exact) with some weird placeholder icons (like hand drawn numbers) are still there
   * A *.psd (Adobe Photoshop) file for the title screen (although it seems it was just for adding the mature logo)
   * Placeholder graphics for the main menu controls (slider, button, etc.) [compilation of all controls](https://raw.githubusercontent.com/ufdada/dk2-tools/master/Screens/dev-controls.PNG)
